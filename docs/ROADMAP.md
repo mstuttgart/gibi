@@ -4,23 +4,32 @@ Gibi is a GTK 4 rewrite of Pynocchio. The earlier Qt versions provide
 behavioral references. Each delivery is reviewed separately by the
 maintainer. There is no fixed release date.
 
-## 5.0 preparation
+## 5.0 release candidate validation
 
-The archive readers, experimental local Flatpak, reading controls,
-desktop file opening and translations are in place. See [NEWS](../NEWS)
-for the unreleased changes and [Features](FEATURES.md) for current limits.
+Gibi is in feature freeze. The current milestone is local validation of
+5.0.0rc1. See [NEWS](../NEWS) for migration guidance and
+[Features](FEATURES.md) for current limits.
 
 - **7.4.3 — Documentation and maintenance.** Keep installation, contribution
   guidance and release notes aligned with the project.
 - **7.4.4 — Interface and accessibility.** Check fullscreen controls,
   keyboard focus, screen reader feedback, contrast and adaptive layouts.
   Small windows are a design goal without a mobile support commitment.
-- **7.5 — Final Flatpak review.** Verify runtime dependencies, permissions,
-  metadata, screenshots and installation. Flathub publication requires
-  separate maintainer approval.
-- **7.6 — Release candidate validation.** Check regressions, updates and
-  migration guidance. Assess responsiveness and memory use with representative
-  comics before deciding on resource limits, asynchronous loading or caching.
+- **7.5 — Final Flatpak review (complete for independent x86_64 distribution).**
+  The packaging audit found no blockers. The source build, bundle installation
+  and all nine manual checks passed before RC preparation.
+- **7.6 — Release candidate validation (current).** Build and install the
+  x86_64 candidate. Check regressions, updates and migration guidance.
+  Assess responsiveness and memory use with representative comics.
+
+## Pending distribution checks
+
+- Verify matching-source availability for bundled LGPL components.
+- Review the SipHash CC0 dedication and notice requirements.
+- Test installation on a system without the GNOME runtime already installed.
+- Build and validate the aarch64 bundle.
+- Keep Flathub submission separate from independent distribution through
+  GitHub Releases. Submission still requires maintainer approval.
 
 ## Pending interface checks on GNOME
 
