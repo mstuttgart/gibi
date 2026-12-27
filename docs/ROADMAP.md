@@ -22,10 +22,31 @@ Gibi is in feature freeze. The current milestone is local validation of
   x86_64 candidate. Check regressions, updates and migration guidance.
   Assess responsiveness and memory use with representative comics.
 
+## Matching sources for GitHub Releases
+
+Publication is pending. For each public Flatpak bundle, including public
+release candidates, complete these steps.
+
+1. Publish a supplementary archive alongside the bundle, for example
+   `gibi-5.0.0-lgpl-sources.tar.gz` for 5.0.0. Include the original py7zr,
+   inflate64, multivolumefile, pybcj and pyppmd source distributions.
+   Preserve their filenames and verify their SHA-256 hashes against the
+   Flatpak manifest for that release.
+2. Provide the exact Gibi source revision, the matching Flatpak manifest,
+   build files and other materials needed to rebuild with modified libraries.
+   Link to the [rebuild instructions](../CONTRIBUTING.md#flatpak-development-builds)
+   at that revision.
+3. Include a short notice next to the download naming the five libraries,
+   their LGPL-2.1-or-later license and where to find the matching sources
+   and rebuild instructions.
+4. Keep the sources and build materials available while the corresponding
+   binaries remain available.
+
+The technical review of PyCryptodome’s SipHash CC0 dedication is complete.
+The bundle preserves the upstream notice. No redistribution blocker was found.
+
 ## Pending distribution checks
 
-- Verify matching-source availability for bundled LGPL components.
-- Review the SipHash CC0 dedication and notice requirements.
 - Test installation on a system without the GNOME runtime already installed.
 - Build and validate the aarch64 bundle.
 - Keep Flathub submission separate from independent distribution through

@@ -1,6 +1,7 @@
 """Exercise window actions when the compiled resources and a display are available."""
 
 import gc
+import tomllib
 import weakref
 from collections.abc import Iterator
 from pathlib import Path
@@ -79,7 +80,7 @@ def book(tmp_path: Path) -> Path:
 
 
 def test_application_identity_and_about(app: "GibiApplication", window: "GibiMainWindow") -> None:
-    from gi.repository import Adw
+    from gi.repository import Adw, Gtk
 
     assert app.get_application_id() == "io.github.mstuttgart.Gibi"
     assert window.__gtype__.name == "GibiMainWindow"
@@ -90,7 +91,26 @@ def test_application_identity_and_about(app: "GibiApplication", window: "GibiMai
 
     assert isinstance(dialog, Adw.AboutDialog)
     assert dialog.get_application_name() == "Gibi"
+    assert dialog.get_license_type() == Gtk.License.GPL_3_0_ONLY
     dialog.close()
+
+
+def test_about_library_notices(app: "GibiApplication", window: "GibiMainWindow") -> None:
+    from gi.repository import Adw, Gtk
+
+    packages = tomllib.loads(Path("uv.lock").read_text())["package"]
+    versions = {package["name"]: package["version"] for package in packages}
+    libraries = ("py7zr", "inflate64", "multivolumefile", "pybcj", "pyppmd")
+
+    with patch.object(Adw.AboutDialog, "add_legal_section") as add_section:
+        app.activate_action("about", None)
+
+    notices = [call.args for call in add_section.call_args_list]
+    assert {title for title, *_ in notices} == {f"{name} {versions[name]}" for name in libraries}
+    for _, copyright_notice, license_type, custom_text in notices:
+        assert "Copyright" in copyright_notice
+        assert license_type == Gtk.License.LGPL_2_1
+        assert custom_text is None
 
 
 def test_navigation_actions_preserve_state_on_load_failure(
