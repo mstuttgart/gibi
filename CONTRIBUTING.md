@@ -136,9 +136,10 @@ to test local changes. To remove the experimental app, run
 flatpak uninstall --user io.github.mstuttgart.Gibi
 ```
 
-The manifest pins Python dependencies and includes architecture-specific
-wheels for x86_64 and aarch64. When updating the SDK or Python dependencies,
-check both sets against the runtime Python ABI (currently CPython 3.14).
+Flatpak Builder downloads pinned sources before the offline build. The SDK
+compiles native Python extensions for the target architecture. When updating
+dependencies, match the py7zr source URLs and hashes to `uv.lock`, review
+build requirements and license notices, and test on x86_64 and aarch64.
 
 ## Maintaining NEWS
 
