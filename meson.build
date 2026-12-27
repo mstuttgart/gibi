@@ -1,6 +1,6 @@
 project(
     'gibi',
-    version: '5.0.0.dev0',
+    version: '5.0.0rc1',
     meson_version: '>= 1.0.0',
 )
 

@@ -1,6 +1,6 @@
 [project]
 name = "gibi"
-version = "5.0.0.dev0"
+version = "5.0.0rc1"
 description = "A simple and distraction-free comic book reader for Linux"
 readme = "README.md"
 requires-python = ">=3.12"

@@ -1,23 +1,22 @@
-Gibi 5.0 (unreleased)
-=====================
+Gibi 5.0.0rc1 (unreleased)
+==========================
 
-Gibi succeeds Pynocchio with a new GTK 4 and libadwaita interface.
+Gibi succeeds Pynocchio. The reader has been rewritten for GTK 4 and
+libadwaita and is available in English and Brazilian Portuguese.
 
-- The header’s Open button now shows an “Open Comic” tooltip. If a comic
-  fails to open, Gibi shows a shorter message and keeps the current page.
-- Press Space to activate a focused button or turn the page while reading.
-  F10 now opens the main menu even when the fullscreen header is hidden.
-- Keep fullscreen controls visible after touching the page. A themed
-  background keeps them readable over light and dark artwork.
-- Open local CBZ, CBT (uncompressed TAR), CBR (RAR3 and RAR5) and CB7
-  comics in independent windows, including from the file manager.
-- Read JPEG, PNG and WebP pages in natural filename order. Jump to a
-  page, use keyboard shortcuts or read fullscreen. Fit pages to the
-  window, width or height.
-- Use the interface in English or Brazilian Portuguese.
+- Open local CBZ (ZIP), CBT (uncompressed TAR), CBR (RAR3 or RAR5) and
+  CB7 (7-Zip) comics. Open several comics from GNOME Files to read each
+  in its own window.
+- Read JPEG, PNG and WebP pages in natural filename order. Fit each page
+  to the window, its width or its height.
+- Turn pages with Left and Right, or press Ctrl+G to jump to a page.
+  If another comic fails to open, your current page stays visible.
+- Press F11 to toggle fullscreen. Move the pointer to the top edge to
+  show the controls, or touch the page to keep them visible.
 
-Encrypted comics and solid RAR and 7-Zip archives are unsupported.
-Large comics may pause the interface while loading.
+Encrypted comics and solid RAR or 7-Zip archives are unsupported.
+CB7 files require unique filenames inside the archive. Large comics
+may pause the interface while loading.
 
 Migration
 ---------
