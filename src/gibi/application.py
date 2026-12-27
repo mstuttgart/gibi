@@ -65,6 +65,44 @@ class GibiApplication(Adw.Application):
             ],
         )
 
+        # Keep the upstream notices verbatim. Libadwaita localizes the license links.
+        dialog.add_legal_section(
+            "py7zr 1.1.4",
+            "Copyright (C) 2019-2024 Hiroshi Miura\n"
+            "pylzma Copyright (c) 2004-2015 by Joachim Bauch\n"
+            "7-Zip Copyright (C) 1999-2010 Igor Pavlov\n"
+            "LZMA SDK Copyright (C) 1999-2010 Igor Pavlov",
+            Gtk.License.LGPL_2_1,
+            None,
+        )
+        dialog.add_legal_section(
+            "inflate64 1.0.4",
+            "Copyright (C) 2022 Hiroshi Miura",
+            Gtk.License.LGPL_2_1,
+            None,
+        )
+        dialog.add_legal_section(
+            "multivolumefile 0.2.3",
+            "Copyright (C) 2020 Hiroshi Miura",
+            Gtk.License.LGPL_2_1,
+            None,
+        )
+        dialog.add_legal_section(
+            "pybcj 1.0.8",
+            "Copyright (C) 2020-2025 Hiroshi Miura\nCopyright (C) 1999-2010 Igor Pavlov",
+            Gtk.License.LGPL_2_1,
+            None,
+        )
+        dialog.add_legal_section(
+            "pyppmd 1.3.3",
+            "Copyright (C) 2020-2025 Hiroshi Miura\n"
+            "Copyright (C) 2020-2021 Ma Lin\n"
+            "Copyright (C) 2010-2012 Lockless Inc.\n"
+            "Copyright (C) 1999-2017 Igor Pavlov",
+            Gtk.License.LGPL_2_1,
+            None,
+        )
+
         dialog.present(self.get_active_window())
 
     def do_activate(self) -> None:

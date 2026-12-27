@@ -13,6 +13,8 @@ libadwaita and is available in English and Brazilian Portuguese.
   If another comic fails to open, your current page stays visible.
 - Press F11 to toggle fullscreen. Move the pointer to the top edge to
   show the controls, or touch the page to keep them visible.
+- Find copyright notices and license links for the LGPL libraries used
+  to read CB7 comics in the Legal section of About Gibi.
 
 Encrypted comics and solid RAR or 7-Zip archives are unsupported.
 CB7 files require unique filenames inside the archive. Large comics
