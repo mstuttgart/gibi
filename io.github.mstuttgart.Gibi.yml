@@ -3,6 +3,8 @@ runtime: org.gnome.Platform
 runtime-version: '51'
 sdk: org.gnome.Sdk
 command: gibi
+# Standalone bundles do not include separate locale extensions.
+separate-locales: false
 finish-args:
   - --socket=wayland
   - --socket=fallback-x11
