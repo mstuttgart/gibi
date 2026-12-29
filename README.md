@@ -23,7 +23,7 @@ comics and solid RAR or 7-Zip archives are unsupported. See the
 
 ## Installation
 
-Gibi 5.0 is the unreleased successor to Pynocchio. You can
+Gibi 5.0.0 succeeds Pynocchio. You can
 [build a local Flatpak](CONTRIBUTING.md#flatpak-development-builds) or
 [run from source](CONTRIBUTING.md#native-development).
 Gibi installs separately and does not import old settings or bookmarks.
