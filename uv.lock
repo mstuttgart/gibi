@@ -421,7 +421,7 @@ wheels = [
 
 [[package]]
 name = "gibi"
-version = "5.0.0rc1"
+version = "5.0.0"
 source = { virtual = "." }
 dependencies = [
     { name = "py7zr" },

@@ -1,5 +1,5 @@
-Gibi 5.0.0rc1 (unreleased)
-==========================
+Gibi 5.0.0 (2026-12-30)
+=======================
 
 Gibi succeeds Pynocchio. The reader has been rewritten for GTK 4 and
 libadwaita and is available in English and Brazilian Portuguese.

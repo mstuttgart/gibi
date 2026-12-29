@@ -2,12 +2,12 @@
 
 Gibi is a GTK 4 rewrite of Pynocchio. The earlier Qt versions provide
 behavioral references. Each delivery is reviewed separately by the
-maintainer. There is no fixed release date.
+maintainer.
 
-## 5.0 release candidate validation
+## Gibi 5.0.0 release
 
-Gibi is in feature freeze. The current milestone is local validation of
-5.0.0rc1. See [NEWS](../NEWS) for migration guidance and
+Gibi is in feature freeze as we prepare the stable release.
+See [NEWS](../NEWS) for migration guidance and
 [Features](FEATURES.md) for current limits.
 
 - **7.4.3 — Documentation and maintenance.** Keep installation, contribution
@@ -18,9 +18,12 @@ Gibi is in feature freeze. The current milestone is local validation of
 - **7.5 — Final Flatpak review (complete for independent x86_64 distribution).**
   The packaging audit found no blockers. The source build, bundle installation
   and all nine manual checks passed before RC preparation.
-- **7.6 — Release candidate validation (current).** Build and install the
-  x86_64 candidate. Check regressions, updates and migration guidance.
-  Assess responsiveness and memory use with representative comics.
+- **7.6 — Release candidate validation (complete).** The maintainer approved
+  5.0.0rc1 after all 16 manual functional checks passed, a period of everyday
+  use and confirmation that all six stability criteria were met. No regressions
+  were reported.
+- **8.1 — Prepare the stable release (current).** Promote the approved
+  candidate to 5.0.0 and finalize the release notes and metadata.
 
 ## Matching sources for GitHub Releases
 
@@ -45,10 +48,12 @@ release candidates, complete these steps.
 The technical review of PyCryptodome’s SipHash CC0 dedication is complete.
 The bundle preserves the upstream notice. No redistribution blocker was found.
 
-## Pending distribution checks
+## Pending distribution tasks
 
+- Build and validate the stable x86_64 Flatpak bundle.
 - Test installation on a system without the GNOME runtime already installed.
 - Build and validate the aarch64 bundle.
+- Prepare AUR packaging.
 - Keep Flathub submission separate from independent distribution through
   GitHub Releases. Submission still requires maintainer approval.
 
