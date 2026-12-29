@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mstuttgart.Gibi</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Gibi</name>
+  <summary>Read comic books</summary>
+  <developer id="io.github.mstuttgart">
+    <name translate="no">Michell Stuttgart</name>
+  </developer>
+  <description>
+    <p>Gibi lets you read your comic book collection in a clean, distraction-free interface.</p>
+    <ul>
+      <li>Read CBZ, CBR, CBT and CB7 comic books.</li>
+      <li>Fit pages to the window, width or height.</li>
+      <li>Enjoy distraction-free fullscreen reading.</li>
+      <li>Navigate pages using keyboard shortcuts.</li>
+      <li>Read different comics in independent windows.</li>
+      <li>Read your local collection offline.</li>
+    </ul>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A full comic page fitted to the window</caption>
+      <image type="source">https://raw.githubusercontent.com/mstuttgart/gibi/a28632b0e789f3d8b665ba9b0250b0685251611c/.github/screenshot-01.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Page navigation below the comic title</caption>
+      <image type="source">https://raw.githubusercontent.com/mstuttgart/gibi/a28632b0e789f3d8b665ba9b0250b0685251611c/.github/screenshot-02.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The start screen with no comic open</caption>
+      <image type="source">https://raw.githubusercontent.com/mstuttgart/gibi/a28632b0e789f3d8b665ba9b0250b0685251611c/.github/screenshot-03.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">io.github.mstuttgart.Gibi.desktop</launchable>
+  <url type="homepage">https://github.com/mstuttgart/gibi</url>
+  <url type="bugtracker">https://github.com/mstuttgart/gibi/issues</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release type="stable" version="@VERSION@" date="2026-12-30"/>
+  </releases>
+</component>

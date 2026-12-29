@@ -1,0 +1,105 @@
+[project]
+name = "gibi"
+version = "5.0.0"
+description = "A simple and distraction-free comic book reader for Linux"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+authors = [
+    { name = "Michell Stuttgart", email = "michellstut@gmail.com" },
+]
+
+dependencies = [
+    "py7zr==1.1.4",
+    "PyGObject",
+    "rarfile",
+]
+
+keywords = [
+    "comics",
+    "comic-reader",
+    "manga",
+    "gtk4",
+    "libadwaita",
+]
+
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Graphics :: Viewers",
+]
+
+[project.urls]
+Repository = "https://github.com/mstuttgart/gibi"
+Issues = "https://github.com/mstuttgart/gibi/issues"
+Changelog = "https://github.com/mstuttgart/gibi/blob/develop/NEWS"
+
+[dependency-groups]
+dev = [
+    "mypy",
+    "pygobject-stubs>=2.20.0",
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "rust-just>=1.59.0",
+]
+
+[tool.uv]
+package = false
+config-settings-package = { pygobject-stubs = { config = "Gtk4,Gdk4,Soup3" } }
+
+[tool.uv.sources]
+rarfile = { git = "https://github.com/mstuttgart/rarfile.git", rev = "cd7c666f8d600544587d7f612a4f81534b19fa7f" }
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "UP",
+    "B",
+    "SIM",
+    "RUF",
+    "PTH",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers --strict-config"
+
+[tool.coverage.run]
+branch = true
+source = ["gibi"]
+patch = ["subprocess"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.pyright]
+include = ["src", "tests"]
+extraPaths = ["src"]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.12"
+pythonPlatform = "Linux"
+typeCheckingMode = "basic"

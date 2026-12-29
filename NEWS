@@ -1,0 +1,29 @@
+Gibi 5.0.0 (2026-12-30)
+=======================
+
+Gibi succeeds Pynocchio. The reader has been rewritten for GTK 4 and
+libadwaita and is available in English and Brazilian Portuguese.
+
+- Open local CBZ (ZIP), CBT (uncompressed TAR), CBR (RAR3 or RAR5) and
+  CB7 (7-Zip) comics. Open several comics from GNOME Files to read each
+  in its own window.
+- Read JPEG, PNG and WebP pages in natural filename order. Fit each page
+  to the window, its width or its height.
+- Turn pages with Left and Right, or press Ctrl+G to jump to a page.
+  If another comic fails to open, your current page stays visible.
+- Press F11 to toggle fullscreen. Move the pointer to the top edge to
+  show the controls, or touch the page to keep them visible.
+- Find copyright notices and license links for the LGPL libraries used
+  to read CB7 comics in the Legal section of About Gibi.
+
+Encrypted comics and solid RAR or 7-Zip archives are unsupported.
+CB7 files require unique filenames inside the archive. Large comics
+may pause the interface while loading.
+
+Migration
+---------
+
+Gibi installs separately from Pynocchio and experimental Nocchio builds.
+It leaves their data in place and does not import settings or bookmarks.
+You may need to select Gibi as your default comic reader and grant file
+access again through the desktop portal.

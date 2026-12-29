@@ -1,0 +1,5 @@
+data/io.github.mstuttgart.Gibi.desktop
+data/io.github.mstuttgart.Gibi.metainfo.xml.in
+data/ui/window.ui
+src/gibi/application.py
+src/gibi/window.py
