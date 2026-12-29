@@ -6,7 +6,8 @@ maintainer.
 
 ## Gibi 5.0.0 release
 
-Gibi is in feature freeze as we prepare the stable release.
+[Gibi 5.0.0](https://github.com/mstuttgart/gibi/releases/tag/v5.0.0)
+was published on December 29, 2026.
 See [NEWS](../NEWS) for migration guidance and
 [Features](FEATURES.md) for current limits.
 
@@ -22,13 +23,16 @@ See [NEWS](../NEWS) for migration guidance and
   5.0.0rc1 after all 16 manual functional checks passed, a period of everyday
   use and confirmation that all six stability criteria were met. No regressions
   were reported.
-- **8.1 — Prepare the stable release (current).** Promote the approved
-  candidate to 5.0.0 and finalize the release notes and metadata.
+- **8.1 — Stable release (complete).** The maintainer approved the final
+  x86_64 Flatpak after all five smoke tests passed. The standalone bundle
+  includes Brazilian Portuguese translations. The published bundle, matching
+  LGPL source archive and `SHA256SUMS` were downloaded and verified against
+  the approved files.
 
 ## Matching sources for GitHub Releases
 
-Publication is pending. For each public Flatpak bundle, including public
-release candidates, complete these steps.
+For each public Flatpak bundle, including public release candidates,
+complete these steps.
 
 1. Publish a supplementary archive alongside the bundle, for example
    `gibi-5.0.0-lgpl-sources.tar.gz` for 5.0.0. Include the original py7zr,
@@ -50,9 +54,9 @@ The bundle preserves the upstream notice. No redistribution blocker was found.
 
 ## Pending distribution tasks
 
-- Build and validate the stable x86_64 Flatpak bundle.
-- Test installation on a system without the GNOME runtime already installed.
-- Build and validate the aarch64 bundle.
+- Verify that Flatpak automatically installs the GNOME runtime on a clean
+  system.
+- Build the aarch64 bundle and test it on aarch64.
 - Prepare AUR packaging.
 - Keep Flathub submission separate from independent distribution through
   GitHub Releases. Submission still requires maintainer approval.
@@ -73,6 +77,8 @@ are not required for the 5.0 release.
   users could reach all controls remains unverified.
 
 ## Open decisions
+
+Consider whether to apply to GNOME Circle.
 
 PDF support was proposed separately. Its backend and release timing
 remain open. Revisit the [rarfile fork](ARCHITECTURE.md#rar-compatibility)
