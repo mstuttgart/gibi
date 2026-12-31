@@ -52,14 +52,23 @@ complete these steps.
 The technical review of PyCryptodome’s SipHash CC0 dedication is complete.
 The bundle preserves the upstream notice. No redistribution blocker was found.
 
-## Pending distribution tasks
+## Distribution priorities
 
+Gibi continues to support independent Flatpak distribution through GitHub
+Releases. The initial Flathub submission was unsuccessful. The maintainer
+has deferred resubmission and may reconsider it after March 2027.
+
+### High priority
+
+- Prepare AUR packaging for Arch Linux.
 - Verify that Flatpak automatically installs the GNOME runtime on a clean
   system.
+- Simplify and document the standalone release process while preserving
+  licensing obligations, matching sources, checksums and manual validation.
+
+### Lower priority
+
 - Build the aarch64 bundle and test it on aarch64.
-- Prepare AUR packaging.
-- Keep Flathub submission separate from independent distribution through
-  GitHub Releases. Submission still requires maintainer approval.
 
 ## Pending interface checks on GNOME
 
@@ -78,7 +87,7 @@ are not required for the 5.0 release.
 
 ## Open decisions
 
-Consider whether to apply to GNOME Circle.
+Applying to GNOME Circle remains a long-term consideration.
 
 PDF support was proposed separately. Its backend and release timing
 remain open. Revisit the [rarfile fork](ARCHITECTURE.md#rar-compatibility)
