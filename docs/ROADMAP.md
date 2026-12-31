@@ -4,6 +4,29 @@ Gibi is a GTK 4 rewrite of Pynocchio. The earlier Qt versions provide
 behavioral references. Each delivery is reviewed separately by the
 maintainer.
 
+## Reading continuity
+
+The provisional scope of [5.1.0](https://github.com/mstuttgart/gibi/milestone/3)
+focuses on helping readers resume a comic and continue through a series.
+No release date has been set.
+
+1. [Save and restore reading progress](https://github.com/mstuttgart/gibi/issues/157)
+   for each comic.
+2. [Open the next or previous comic](https://github.com/mstuttgart/gibi/issues/158)
+   in the same directory. A Flatpak grant for one file may exclude its
+   siblings. Ask readers to select the directory when access is needed.
+3. [Show recently opened comics](https://github.com/mstuttgart/gibi/issues/159)
+   so readers can return to a series.
+
+## Later reading improvements
+
+These improvements are listed in priority order and have no target release.
+
+1. [Double-page reading](https://github.com/mstuttgart/gibi/issues/160)
+2. [Zoom and page panning](https://github.com/mstuttgart/gibi/issues/161)
+3. [PDF support](https://github.com/mstuttgart/gibi/issues/162), subject to
+   review of the rendering backend, packaging and licensing.
+
 ## Gibi 5.0.0 release
 
 [Gibi 5.0.0](https://github.com/mstuttgart/gibi/releases/tag/v5.0.0)
@@ -13,9 +36,6 @@ See [NEWS](../NEWS) for migration guidance and
 
 - **7.4.3 — Documentation and maintenance.** Keep installation, contribution
   guidance and release notes aligned with the project.
-- **7.4.4 — Interface and accessibility.** Check fullscreen controls,
-  keyboard focus, screen reader feedback, contrast and adaptive layouts.
-  Small windows are a design goal without a mobile support commitment.
 - **7.5 — Final Flatpak review (complete for independent x86_64 distribution).**
   The packaging audit found no blockers. The source build, bundle installation
   and all nine manual checks passed before RC preparation.
@@ -70,30 +90,25 @@ has deferred resubmission and may reconsider it after March 2027.
 
 - Build the aarch64 bundle and test it on aarch64.
 
-## Pending interface checks on GNOME
+## Interface quality
 
-Orca, physical touch (including hybrid input) and virtual keyboard testing
-are not required for the 5.0 release.
+Preserve keyboard navigation, focus, accessible control names, touchscreen
+behavior and adaptive layouts as reading features evolve. Address reported
+regressions during normal maintenance. Small windows remain a design goal
+without a mobile support commitment.
 
-- Check what Orca reads in English and Brazilian Portuguese. Use the results
-  to decide whether page context or page change announcements need work.
-- Test a physical touchscreen and switching between touch and a pointer.
-  Check page selection with the virtual keyboard open.
-- Check enlarged text with typical comic page counts. In virtual tests,
-  five-digit counters pushed the minimum window width above 360 pixels.
-- Verify selection and cancellation in the external file chooser on very
-  small displays. Its frame exceeded the 360 × 294 test display, but whether
-  users could reach all controls remains unverified.
+[Enlarged-text validation](https://github.com/mstuttgart/gibi/issues/150)
+remains a lower priority. In virtual tests, five-digit counters pushed
+the minimum window width above 360 pixels. Check typical comic page counts
+when revisiting this.
 
 ## Open decisions
 
 Applying to GNOME Circle remains a long-term consideration.
 
-PDF support was proposed separately. Its backend and release timing
-remain open. Revisit the [rarfile fork](ARCHITECTURE.md#rar-compatibility)
+Revisit the [rarfile fork](ARCHITECTURE.md#rar-compatibility)
 when the upstream fixes are available.
 
-Earlier ideas include recent files, reading progress, bookmarks, additional
-page layouts, zoom, thumbnails, rotation, image directories, adjacent
-documents, export and ComicInfo.xml or MetronInfo.xml metadata. These are
-candidates without a delivery commitment.
+Other candidates include bookmarks, thumbnails, rotation, image directories,
+export and ComicInfo.xml or MetronInfo.xml metadata. These have no delivery
+commitment.
