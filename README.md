@@ -23,9 +23,50 @@ comics and solid RAR or 7-Zip archives are unsupported. See the
 
 ## Installation
 
-Gibi 5.0.0 succeeds Pynocchio. You can
-[build a local Flatpak](CONTRIBUTING.md#flatpak-development-builds) or
+### Flatpak (recommended)
+
+For x86_64 Linux, [install Flatpak](https://flatpak.org/setup/) and download
+the prebuilt `.flatpak` bundle from the
+[latest Gibi release](https://github.com/mstuttgart/gibi/releases/latest).
+
+Open a terminal in the download folder. To let Flatpak install the GNOME 51
+runtime if needed, add Flathub for your user account.
+
+```sh
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
+
+Install Gibi using the filename you downloaded. Accept the prompt to install
+the runtime if it appears.
+
+```sh
+flatpak install --user ./Gibi-5.0.0-x86_64.flatpak
+```
+
+If Flatpak reports a missing runtime, run the following command and retry
+the bundle installation.
+
+```sh
+flatpak install --user flathub org.gnome.Platform//51
+```
+
+Launch Gibi from the application menu or run the following command.
+
+```sh
+flatpak run io.github.mstuttgart.Gibi
+```
+
+To update Gibi, download the newer bundle and repeat the bundle installation
+command with the new filename.
+
+### From source
+
+You can [build a local Flatpak](CONTRIBUTING.md#flatpak-development-builds) or
 [run from source](CONTRIBUTING.md#native-development).
+
+### Migrating from Pynocchio
+
+Gibi 5.0.0 succeeds Pynocchio.
 Gibi installs separately and does not import old settings or bookmarks.
 See [NEWS](NEWS) for migration details and
 [previous releases](https://github.com/mstuttgart/gibi/releases) for Pynocchio.
